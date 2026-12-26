@@ -9,6 +9,7 @@
 | Update 1 Acer laptops since 2020 Intel  (InsydeH2O) | [Download RAW](NewConfigs/Acer/Acer-202x-Intel-Insyde-Update1_ENG.cfg) |
 | Update 4 Lenovo Legion pre-2026 Intel and AMD  (InsydeH2O) | [Download RAW](NewConfigs/Lenovo/Lenovo2025-Insyde-Update4_ENG.cfg) |
 | Update 2 Clevo laptops w/ NH, NP, PD, V boards  (InsydeH2O) | [Download RAW](NewConfigs/Clevo/Clevo-Insyde-Update2_ENG_NOCON.cfg) |
+| Acer Predator Helios Neo 16S AI (PHN16S-71, BIOS V1.28, InsydeH2O) | [Download RAW](NewConfigs/Acer/PHN16S-71_V128_Insyde_BiosUnlock_ENG_LOG.cfg) |
 
 </details>
 
